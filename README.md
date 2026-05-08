@@ -25,5 +25,5 @@
 1. مخزن را کلون کنید
 
 ```bash
-git clone https://github.com/USERNAME/REPO-NAME.git
+git clone https://github.com/mohammadreza961375/iknow.git
 ```
