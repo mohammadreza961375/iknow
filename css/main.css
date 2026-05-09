@@ -1,0 +1,44 @@
+
+/*!* css reset *!*/
+/**::after,*/
+/**::before,*/
+/** {*/
+/*	padding: 0;*/
+/*	margin: 0;*/
+/*	box-sizing: border-box;*/
+/*}*/
+
+/*ul,*/
+/*li {*/
+/*	list-style-type: none;*/
+/*}*/
+
+/*a {*/
+/*	text-decoration: none;*/
+/*}*/
+/*body {*/
+/*	font-family: "Iranian-Sans";*/
+/*}*/
+/*!* end css reset *!*/
+/*!* varibles *!*/
+/*:root {*/
+/*	--color-primary: #ff451b;*/
+/*	--color-secondary: #ffb324;*/
+/*	--color-gray: #494b50;*/
+/*	--color-gray-2: #a7afbd;*/
+/*	--color-gray-3: #777a7f;*/
+/*	--color-white: #ffffff;*/
+/*	--color-dark: #1a1a1a;*/
+/*	--color-dark-light: #2a2a2a;*/
+/*	--color-border: rgba(255, 255, 255, 0.1);*/
+/*	--transition: 500ms;*/
+/*	--transition-fast: 300ms;*/
+/*	--transition-slow: 800ms;*/
+/*}*/
+/*!* varibles *!*/
+/*!* main-navigation *!*/
+
+/* #root {
+	background: url(../images/hero.jpg) no-repeat center fixed;
+} */
+

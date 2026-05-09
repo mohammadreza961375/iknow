@@ -1,0 +1,7 @@
+@font-face {
+    font-family: 'Iranian-Sans';
+    src: url('AIranianSans.woff2') format('woff2'),
+         url('AIranianSans.woff') format('woff'),
+         url('AIranianSans.ttf') format('truetype'),
+         url('AIranianSans.eot') format('embedded-opentype');
+}
